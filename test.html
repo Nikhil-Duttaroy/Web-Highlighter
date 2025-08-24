@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Page for Web Highlighter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .test-text {
+            background: #f0f0f0;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .instructions {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Web Highlighter Test Page</h1>
+    
+    <div class="instructions">
+        <h3>Testing Instructions:</h3>
+        <ol>
+            <li>Make sure the Web Highlighter extension is loaded in Chrome</li>
+            <li>Select any text below by clicking and dragging</li>
+            <li>You should see a "Save Highlight" popup appear</li>
+            <li>Check the browser console (F12) for debug messages</li>
+        </ol>
+    </div>
+
+    <div class="test-text">
+        <h2>Sample Text to Highlight</h2>
+        <p>This is a paragraph with some sample text that you can try to highlight. 
+        Select this text by clicking and dragging your mouse over it. The extension 
+        should detect your selection and show a popup asking if you want to save the highlight.</p>
+        
+        <p>Here's another paragraph with more text to test with. You can highlight 
+        individual sentences, multiple paragraphs, or just a few words. The popup 
+        should appear near where you make your selection.</p>
+    </div>
+
+    <div class="test-text">
+        <h3>More Test Content</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod 
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, 
+        quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+        dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, 
+        sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    </div>
+
+    <div class="test-text">
+        <h3>Debug Information</h3>
+        <p>If the popup is not appearing:</p>
+        <ul>
+            <li>Check if the extension is enabled in chrome://extensions/</li>
+            <li>Look for console messages from the WebHighlighter</li>
+            <li>Try refreshing the page</li>
+            <li>Check if there are any JavaScript errors in the console</li>
+        </ul>
+    </div>
+
+    <script>
+        // Simple test page for Web Highlighter extension
+        // No debugging code needed for production use
+    </script>
+</body>
+</html>
